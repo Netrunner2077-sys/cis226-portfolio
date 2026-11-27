@@ -1,0 +1,84 @@
+    1  git pull
+    2  mkdir -p week09-networking
+    3  nano week09-networking/network_summary.txt
+    4  nano week09-networking/remote_summary.txt
+    5  nano week09-networking/network-or-host.md
+    6  nano README.md
+    7  git add week09-networking README.md
+    8  git grep -niE "BEGIN (OPENSSH|RSA|EC) PRIVATE KEY|github_pat_|ghp_|password|secret|token" || echo "scrub check: nothing found"
+    9  git grep -n "TODO" -- week09-networking README.md || echo "no TODO left"
+   10  git commit -m "Add Week 9 networking work"
+   11  git push
+   12  git log --oneline
+   13  git status
+   14  EXIT
+   15  exit
+   16  vim choice.txt
+   17  cd /workspaces/cis226-portfolio
+   18  git pull
+   19  mkdir -p week14-capstone-plan
+   20  cd week14-capstone-plan
+   21  wc -l ../week13-loops/report-all.sh
+   22  vim choice.txt
+   23  git add .
+   24  git commit -m "Choose my Capstone project"
+   25  vim spike.sh
+   26  chmod +x spike.sh
+   27  ./spike.sh 2>&1 | tee spike-output.txt
+   28  git add spike.sh spike-output.txt
+   29  git commit -m "Add spike for the riskiest step"
+   30  cat > PLAN.md <<'EOF'
+# Capstone Plan
+## Problem
+## What it does
+## How it works
+## What can go wrong
+## How I will test it
+## Week 15 schedule
+EOF
+
+   31  cp PLAN.md PLAN-starter.md
+   32  ls
+   33  vim check-plan.sh
+   34  chmod +x check-plan.sh
+   35  ./check-plan.sh --help
+   36  ./check-plan.sh
+   37  echo $?
+   38  ./check-plan.sh no-such-plan.md
+   39  echo $?
+   40  touch blank.md
+   41  ./check-plan.sh blank.md
+   42  echo $?
+   43  rm blank.md
+   44  git add check-plan.sh PLAN.md PLAN-starter.md
+   45  git commit -m "Add check-plan.sh and the plan starter"
+   46  ./check-plan.sh
+   47  echo $?
+   48  wc -w PLAN.md
+   49  git add PLAN.md
+   50  git commit -m "Write the Capstone plan"
+   51  mv ../choice.txt .
+   52  git add choice.txt
+   53  git commit -m "Move choice.txt into week14-capstone-plan"
+   54  vim PLAN.md
+   55  ./check-plan.sh
+   56  echo $?
+   57  wc -w PLAN.md
+   58  git add PLAN.md
+   59  git commit -m "Write the Capstone plan"
+   60  cd /workspaces/cis226-portfolio/week14-capstone-plan
+   61  pwd
+   62  rm -r testdata
+   63  ls
+   64  { echo "== Scripts =="; ls -l *.sh; echo "== Plan check =="; ./check-plan.sh 2>&1; echo "exit code: $?"; echo "== Starter template =="; ./check-plan.sh PLAN-starter.md 2>&1; echo "exit code: $?"; echo "== Missing file =="; ./check-plan.sh no-such-plan.md 2>&1; echo "exit code: $?"; echo "== Empty file =="; touch blank.md; ./check-plan.sh blank.md 2>&1; echo "exit code: $?"; rm blank.md; echo "== Spike output =="; cat spike-output.txt; echo "== Plan size =="; wc -w PLAN.md; } | tee week14_summary.txt
+   65  vim ../README.md
+   66  vim capstone.sh
+   67  chmod +x capstone.sh
+   68  ./capstone.sh --help
+   69  echo $?
+   70  ./capstone.sh
+   71  cat capstone.log
+   72  rm capstone.log
+   73  git add capstone.sh
+   74  git commit -m "Add capstone.sh skeleton Side Quest"
+   75  history > history-week14.txt

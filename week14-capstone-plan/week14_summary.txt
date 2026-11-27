@@ -1,0 +1,33 @@
+== Scripts ==
+-rwxrwxrwx 1 codespace codespace 1414 Nov 27 22:27 check-plan.sh
+-rwxrwxrwx 1 codespace codespace  612 Nov 27 22:23 spike.sh
+== Plan check ==
+check-plan: OK Problem - 53 words
+check-plan: OK What it does - 77 words
+check-plan: OK How it works - 47 words
+check-plan: OK What can go wrong - 51 words
+check-plan: OK How I will test it - 43 words
+check-plan: OK Week 15 schedule - 58 words
+check-plan: Done: 6 of 6 sections OK, 360 words.
+exit code: 0
+== Starter template ==
+check-plan: MISSING Problem - 0 words, need at least 10
+check-plan: MISSING What it does - 0 words, need at least 10
+check-plan: MISSING How it works - 0 words, need at least 10
+check-plan: MISSING What can go wrong - 0 words, need at least 10
+check-plan: MISSING How I will test it - 0 words, need at least 10
+check-plan: MISSING Week 15 schedule - 0 words, need at least 10
+check-plan: Done: 0 of 6 sections OK, 28 words.
+exit code: 3
+== Missing file ==
+Error: 'no-such-plan.md' is not a file.
+exit code: 1
+== Empty file ==
+Error: 'blank.md' is empty.
+exit code: 2
+== Spike output ==
+      3 192.168.1.10
+      2 10.0.0.5
+      1 172.16.0.4
+== Plan size ==
+360 PLAN.md
