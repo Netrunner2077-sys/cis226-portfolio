@@ -1,3 +1,0 @@
-First choice: Log triage tool
-Backup idea: Disk space watchdog
-Why: Scanning through raw log files line by line by hand to count errors and find the busiest IP addresses is slow and easy to miss.
