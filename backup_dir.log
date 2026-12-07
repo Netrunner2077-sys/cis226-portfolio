@@ -1,0 +1,5 @@
+2026-12-07 23:29:12 [INFO] Starting backup job
+2026-12-07 23:29:12 [INFO] Archiving 'test_data' to './backups/test_data_20261207_232912.tar.gz'...
+2026-12-07 23:29:12 [INFO] Backup complete: ./backups/test_data_20261207_232912.tar.gz (4.0K)
+2026-12-07 23:29:12 [INFO] Finished backup job
+2026-12-07 23:29:12 [ERROR] Path 'missing_folder' does not exist.
