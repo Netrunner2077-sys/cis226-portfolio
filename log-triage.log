@@ -1,0 +1,6 @@
+2026-12-07 23:52:38 [INFO] Starting log triage on 'test_data/access.log'
+2026-12-07 23:52:38 [INFO] Finished triage: 3 error(s) found (exiting 3)
+2026-12-07 23:52:38 [INFO] Starting log triage on 'test_data/clean.log'
+2026-12-07 23:52:38 [INFO] Finished triage: clean log (exiting 0)
+2026-12-07 23:52:38 [ERROR] File 'no-such.log' does not exist.
+2026-12-07 23:52:38 [ERROR] File 'test_data/empty.log' is empty.
